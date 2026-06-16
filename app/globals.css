@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Pozadine */
+  --color-bg: #161616;
+  --color-bg-soft: #1c1c1c;
+  --color-card: #202020;
+  --color-card-soft: #262626;
+  --color-line: #2e2e2e;
+
+  /* Tekst */
+  --color-foreground: #ededed;
+  --color-muted: #9a9a9a;
+
+  /* Brend boje (Sniffy) */
+  --color-brand-yellow: #f3c11b;
+  --color-brand-blue: #2ca9e1;
+  --color-brand-green: #74c948;
+  --color-brand-red: #e23b3b;
+  --color-brand-orange: #e0961d;
+
+  /* Fontovi (vrednosti dolaze iz next/font u layout-u) */
+  --font-display: var(--font-archivo-black);
+  --font-sans: var(--font-inter);
+  --font-cond: var(--font-saira);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Naslovi koriste display font */
+.font-display {
+  font-family: var(--font-display), Arial, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.font-cond {
+  font-family: var(--font-cond), Arial, sans-serif;
+}
